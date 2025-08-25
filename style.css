@@ -1,0 +1,21 @@
+.container{
+    align-items: center;
+    align-content: center;
+    margin: 20%;
+    margin-top: 0%;
+    margin-bottom: 0%;
+}
+
+.font{
+    font-size: 40px;
+}
+
+.headline{
+    font-size: 60px;
+}
+
+.bild{
+    display: block;
+    margin: auto;
+    width: 50%;
+}
